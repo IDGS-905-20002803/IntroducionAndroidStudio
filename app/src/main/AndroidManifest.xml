@@ -12,6 +12,18 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.IDGS905_BaseAndroid">
         <activity
+            android:name=".ExamenResistencia.ExamenResistencia"
+            android:exported="false" />
+        <activity
+            android:name=".SumaVeces.SumaResultActivity"
+            android:exported="false" />
+        <activity
+            android:name=".SumaVeces.SumaVecesActivity"
+            android:exported="false" />
+        <activity
+            android:name=".Ejemplo2.ResultActivity"
+            android:exported="false" />
+        <activity
             android:name=".Ejemplo2.Ejemplo2Activity"
             android:exported="false" />
         <activity
